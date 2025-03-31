@@ -1,4 +1,4 @@
-Core based on https://github.com/arduino/zephyr/tree/arduino_core_merge_post_4.1 , core produced by (this)[https://github.com/arduino/ArduinoCore-zephyr/actions/runs/14090327475] CI job
+Core based on https://github.com/arduino/zephyr/tree/arduino_core_merge_post_4.1 , core produced by [this](https://github.com/arduino/ArduinoCore-zephyr/actions/runs/14090327475) CI job
 
 # New features:
 * Initial support for Portenta C33
