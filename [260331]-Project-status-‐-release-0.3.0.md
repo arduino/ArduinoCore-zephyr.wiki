@@ -8,9 +8,12 @@ Core based on https://github.com/arduino/zephyr/tree/arduino_core_merge_post_4.1
 * Move .overlay and .conf for loader in `variant` folder to avoid duplication
 * Rename the boards to the full name is now the variant folder name (to simplify porting to new targets)
 * Support files with CFLAGS etc are now automatically created
+* Update `post_build_tool` to match the new `loader` scheme
 
 # Fully Linked builds:
-* 
+By using the same mechanism of `llext` builds, we can actually extract the position of the symbols (in the `loader` binary) at COMPILE time, using them to actually link the application.
+This allows overcoming the biggest issue in `llext` builds, which is the high RAM usage. The downside is that, unlike `llext` builds that keep working while the loader is updated, that the sketch must be recompiled every time the loader updates.
+The `fully_linked` menu entry is only available for Portenta C33 at the moment.
 
 # Compatibility matrix:
 
